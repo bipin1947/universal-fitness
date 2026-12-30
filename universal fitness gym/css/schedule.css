@@ -1,0 +1,202 @@
+/* HERO SECTION */
+
+.schedule-hero {
+    padding: 80px 0;
+    background: linear-gradient(120deg, #101110 45%, #263719);
+    border-bottom: 1px solid var(--line);
+}
+
+.schedule-hero h1 {
+    font-size: clamp(42px, 7vw, 90px);
+    line-height: 1;
+    letter-spacing: -.055em;
+    font-weight: 900;
+}
+
+.schedule-hero h1 span {
+    color: var(--accent);
+}
+
+.schedule-hero p {
+    margin-top: 22px;
+    color: var(--muted);
+    max-width: 600px;
+}
+
+/* SCHEDULE SECTION */
+
+.schedule-section {
+    padding: 65px 0 80px;
+}
+
+.schedule-description {
+    margin: 12px 0 28px;
+    color: var(--muted);
+}
+
+/* DAY FILTER */
+
+.day-filter {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.day-filter button {
+    padding: 16px 8px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.day-filter button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-3px);
+}
+
+.day-filter button[aria-pressed="true"] {
+    background: var(--accent);
+    color: #101110;
+    border-color: var(--accent);
+}
+
+#selected-day {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* SCHEDULE TABLE */
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+}
+
+.schedule-table {
+    width: 100%;
+    min-width: 690px;
+    border-collapse: collapse;
+    text-align: left;
+    background: var(--surface);
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 19px 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.schedule-table th {
+    background: #22291d;
+    color: var(--accent);
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.schedule-table td {
+    font-size: 15px;
+}
+
+.schedule-table td:first-child {
+    color: var(--accent);
+    white-space: nowrap;
+    font-weight: 800;
+}
+
+.schedule-table tbody tr {
+    transition: background .2s;
+}
+
+/* TABLE HOVER EFFECT */
+
+.schedule-table tbody tr:hover {
+    background: #242d1f;
+}
+
+.schedule-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.schedule-table .btn {
+    white-space: nowrap;
+}
+
+.schedule-note {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* MEMBERSHIP BANNER */
+
+.schedule-cta {
+    margin-top: 55px;
+    padding: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #1b2116;
+}
+
+.schedule-cta h2 {
+    font-size: clamp(25px, 3vw, 36px);
+    margin: 0;
+}
+
+.schedule-cta p {
+    margin-top: 10px;
+    color: var(--muted);
+}
+
+/* RESPONSIVE NAVIGATION */
+
+@media (min-width: 961px) and (max-width: 1120px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 14px 0;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 620px) {
+
+    .schedule-hero {
+        padding: 55px 0;
+    }
+
+    .schedule-section {
+        padding: 45px 0;
+    }
+
+    .day-filter {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .day-filter button {
+        padding: 12px 5px;
+    }
+
+    .schedule-cta {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 22px;
+    }
+}
